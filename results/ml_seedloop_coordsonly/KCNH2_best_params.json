@@ -1,0 +1,235 @@
+[
+ {
+  "dataset": "KCNH2",
+  "split_seed": 0,
+  "fold": 0,
+  "model": "coords",
+  "K": 37,
+  "inner_score": 0.6855986286909679,
+  "grid": null,
+  "xgb": {
+   "n_estimators": 313,
+   "max_depth": 6,
+   "learning_rate": 0.013315123017260396,
+   "subsample": 0.8035338170888768,
+   "colsample_bytree": 0.8014916247755354,
+   "min_child_weight": 1.849259439715729,
+   "reg_lambda": 5.772991590503246,
+   "reg_alpha": 0.010358566241160137,
+   "gamma": 0.822548100056215
+  },
+  "n_train": 3686,
+  "n_test": 1209
+ },
+ {
+  "dataset": "KCNH2",
+  "split_seed": 0,
+  "fold": 0,
+  "model": "coords + PL",
+  "K": 37,
+  "inner_score": 0.7853386783268909,
+  "grid": {
+   "layers": 3,
+   "step": 0.25,
+   "h0": [
+    -2.0,
+    1.0
+   ],
+   "h1": [
+    -3.0,
+    3.0
+   ],
+   "h2": [
+    2.0,
+    4.0
+   ]
+  },
+  "xgb": {
+   "n_estimators": 317,
+   "max_depth": 4,
+   "learning_rate": 0.011749103025018009,
+   "subsample": 0.6693571374431243,
+   "colsample_bytree": 0.6022456743536153,
+   "min_child_weight": 6.227428443614417,
+   "reg_lambda": 0.2546617867148442,
+   "reg_alpha": 2.971343123569159,
+   "gamma": 3.372404616120406
+  },
+  "n_train": 3686,
+  "n_test": 1209
+ },
+ {
+  "dataset": "KCNH2",
+  "split_seed": 0,
+  "fold": 1,
+  "model": "coords",
+  "K": 37,
+  "inner_score": 0.6355259202956892,
+  "grid": null,
+  "xgb": {
+   "n_estimators": 88,
+   "max_depth": 7,
+   "learning_rate": 0.01212415076013643,
+   "subsample": 0.6586241287897328,
+   "colsample_bytree": 0.3765093448812249,
+   "min_child_weight": 4.290474826510776,
+   "reg_lambda": 12.90962513521851,
+   "reg_alpha": 1.196517051495915,
+   "gamma": 0.8022061850929767
+  },
+  "n_train": 3724,
+  "n_test": 1171
+ },
+ {
+  "dataset": "KCNH2",
+  "split_seed": 0,
+  "fold": 1,
+  "model": "coords + PL",
+  "K": 37,
+  "inner_score": 0.6689277855582417,
+  "grid": {
+   "layers": 1,
+   "step": 0.5,
+   "h0": [
+    -1.0,
+    0.0
+   ],
+   "h1": [
+    1.0,
+    4.0
+   ],
+   "h2": [
+    0.0,
+    1.0
+   ]
+  },
+  "xgb": {
+   "n_estimators": 576,
+   "max_depth": 5,
+   "learning_rate": 0.010520128401938923,
+   "subsample": 0.5606711895375558,
+   "colsample_bytree": 0.72516035687701,
+   "min_child_weight": 1.1513039289739373,
+   "reg_lambda": 2.0542744144184315,
+   "reg_alpha": 2.8224983593103428,
+   "gamma": 2.0693457262159023
+  },
+  "n_train": 3724,
+  "n_test": 1171
+ },
+ {
+  "dataset": "KCNH2",
+  "split_seed": 0,
+  "fold": 2,
+  "model": "coords",
+  "K": 37,
+  "inner_score": 0.6572202393221346,
+  "grid": null,
+  "xgb": {
+   "n_estimators": 580,
+   "max_depth": 6,
+   "learning_rate": 0.015730244546387044,
+   "subsample": 0.5589108016847503,
+   "colsample_bytree": 0.3967607314564846,
+   "min_child_weight": 3.1037826535572277,
+   "reg_lambda": 0.18836664585376395,
+   "reg_alpha": 0.0032977270205480497,
+   "gamma": 0.579369074307727
+  },
+  "n_train": 3423,
+  "n_test": 1472
+ },
+ {
+  "dataset": "KCNH2",
+  "split_seed": 0,
+  "fold": 2,
+  "model": "coords + PL",
+  "K": 37,
+  "inner_score": 0.7780871956282521,
+  "grid": {
+   "layers": 2,
+   "step": 0.25,
+   "h0": null,
+   "h1": [
+    0.0,
+    6.0
+   ],
+   "h2": [
+    -2.0,
+    1.0
+   ]
+  },
+  "xgb": {
+   "n_estimators": 318,
+   "max_depth": 4,
+   "learning_rate": 0.02966022787021534,
+   "subsample": 0.7334127422294586,
+   "colsample_bytree": 0.6168785617043305,
+   "min_child_weight": 1.3240559075506138,
+   "reg_lambda": 38.14762788228416,
+   "reg_alpha": 0.08721615954021444,
+   "gamma": 4.516942531029282
+  },
+  "n_train": 3423,
+  "n_test": 1472
+ },
+ {
+  "dataset": "KCNH2",
+  "split_seed": 0,
+  "fold": 3,
+  "model": "coords",
+  "K": 37,
+  "inner_score": 0.680168152103254,
+  "grid": null,
+  "xgb": {
+   "n_estimators": 529,
+   "max_depth": 5,
+   "learning_rate": 0.013078959485024922,
+   "subsample": 0.7736688505968929,
+   "colsample_bytree": 0.6302401721956512,
+   "min_child_weight": 3.552927422160556,
+   "reg_lambda": 27.072186778414647,
+   "reg_alpha": 1.34037016050248,
+   "gamma": 1.0581557561756143
+  },
+  "n_train": 3852,
+  "n_test": 1043
+ },
+ {
+  "dataset": "KCNH2",
+  "split_seed": 0,
+  "fold": 3,
+  "model": "coords + PL",
+  "K": 37,
+  "inner_score": 0.7462835462091005,
+  "grid": {
+   "layers": 1,
+   "step": 0.5,
+   "h0": [
+    -3.0,
+    0.0
+   ],
+   "h1": [
+    2.0,
+    6.0
+   ],
+   "h2": [
+    -1.0,
+    2.0
+   ]
+  },
+  "xgb": {
+   "n_estimators": 423,
+   "max_depth": 6,
+   "learning_rate": 0.019388268798624726,
+   "subsample": 0.8534061531016579,
+   "colsample_bytree": 0.40139483522788827,
+   "min_child_weight": 1.5881772640301883,
+   "reg_lambda": 7.486837886220706,
+   "reg_alpha": 0.0018288756919376864,
+   "gamma": 4.1978647275619
+  },
+  "n_train": 3852,
+  "n_test": 1043
+ }
+]
